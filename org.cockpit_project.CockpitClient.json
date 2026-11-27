@@ -33,8 +33,8 @@
       "sources": [
         {
           "type": "archive",
-          "url": "https://github.com/cockpit-project/cockpit/releases/download/372/cockpit-372.tar.xz",
-          "sha256": "a74d28489341e880f73224174dd21e0b48ce7e78999801369855f74d6df4a53b"
+          "url": "https://github.com/cockpit-project/cockpit/releases/download/373/cockpit-373.tar.xz",
+          "sha256": "31a668a73691ec31adbaf4a8b35d54c9395446f613b9d19804b2eb3bdb6439f6"
         },
         {
           "type": "file",
